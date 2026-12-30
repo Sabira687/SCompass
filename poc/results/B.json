@@ -1,0 +1,86 @@
+{
+ "setting": "B",
+ "name": "2400 px, no rotation",
+ "height": 2400,
+ "rotateAuto": false,
+ "removeLines": false,
+ "documents": [
+  {
+   "id": "S1",
+   "correct": 10,
+   "total": 17,
+   "errors": [
+    "PA1 points: expected 30, got nothing",
+    "PA2 points: expected 30, got nothing",
+    "Midterm points: expected 40, got nothing",
+    "PA3 points: expected 30, got nothing",
+    "PA4 points: expected 30, got nothing",
+    "End term points: expected 40, got nothing",
+    "Final exam points: expected 100, got nothing"
+   ]
+  },
+  {
+   "id": "S2",
+   "correct": 7,
+   "total": 7,
+   "errors": []
+  },
+  {
+   "id": "S3",
+   "correct": 15,
+   "total": 21,
+   "errors": [
+    "Assignment 6 points: expected 20, got nothing",
+    "Assignment 6 week: expected 7, got nothing",
+    "Assignment 7 points: expected 20, got nothing",
+    "Assignment 7 week: expected 8, got nothing",
+    "Assignment 8 points: expected 20, got nothing",
+    "Assignment 8 week: expected 9, got nothing"
+   ]
+  },
+  {
+   "id": "S4",
+   "correct": 20,
+   "total": 23,
+   "errors": [
+    "End term points: expected 40, got nothing",
+    "week list: expected 2,2,3,3,4,4,5,5,6,6,7,7,8,9,10, got 2,2,3,3,4,4,5,6,7,7,8,9,10"
+   ]
+  },
+  {
+   "id": "S5",
+   "correct": 0,
+   "total": 21,
+   "errors": [
+    "Assignment 1 points: expected 20, got nothing",
+    "Assignment 1 week: expected 1, got nothing",
+    "Assignment 2 points: expected 20, got nothing",
+    "Assignment 2 week: expected 2, got nothing",
+    "Assignment 3 points: expected 20, got nothing",
+    "Assignment 3 week: expected 3, got nothing",
+    "Assignment 4 points: expected 20, got nothing",
+    "Assignment 4 week: expected 4, got nothing",
+    "Midterm points: expected 20, got nothing",
+    "Midterm week: expected 5, got nothing",
+    "Assignment 5 points: expected 20, got nothing",
+    "Assignment 5 week: expected 6, got nothing",
+    "Assignment 6 points: expected 20, got nothing",
+    "Assignment 6 week: expected 7, got nothing",
+    "Assignment 7 points: expected 20, got nothing",
+    "Assignment 7 week: expected 8, got nothing",
+    "Assignment 8 points: expected 20, got nothing",
+    "Assignment 8 week: expected 9, got nothing",
+    "End term points: expected 20, got nothing",
+    "End term week: expected 10, got nothing",
+    "Final exam points: expected 100, got nothing"
+   ]
+  }
+ ],
+ "correct": 52,
+ "total": 89,
+ "wrong": 0,
+ "missing": 37,
+ "msPerPage": 2405,
+ "accuracy": 58.4,
+ "pages": 11
+}

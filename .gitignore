@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/
+.env
+.DS_Store
+~$*
+*.traineddata
+# Private sample files: they contain names and signatures
+/Силлабусы/
+/Акад*.pdf
+/Assignment*.docx
+/.claude/
+# Reports are submitted through Moodle
+/Report_*.pdf

@@ -1,0 +1,66 @@
+{
+ "setting": "D",
+ "name": "3200 px, page straightened",
+ "height": 3200,
+ "rotateAuto": true,
+ "removeLines": false,
+ "documents": [
+  {
+   "id": "S1",
+   "correct": 12,
+   "total": 17,
+   "errors": [
+    "PA1 points: expected 30, got nothing",
+    "PA2 points: expected 30, got nothing",
+    "week list: expected 1,2,3,4,5,6,7,8,9,10, got 4,5,6,7,8,9,10"
+   ]
+  },
+  {
+   "id": "S2",
+   "correct": 7,
+   "total": 7,
+   "errors": []
+  },
+  {
+   "id": "S3",
+   "correct": 20,
+   "total": 21,
+   "errors": [
+    "Final exam points: expected 100, got nothing"
+   ]
+  },
+  {
+   "id": "S4",
+   "correct": 0,
+   "total": 23,
+   "errors": [
+    "Assignment 1 points: expected 20, got nothing",
+    "Assignment 2 points: expected 20, got nothing",
+    "Assignment 3 points: expected 20, got nothing",
+    "Midterm points: expected 40, got nothing",
+    "Assignment 4 points: expected 20, got nothing",
+    "Assignment 5 points: expected 20, got nothing",
+    "Assignment 6 points: expected 20, got nothing",
+    "End term points: expected 40, got nothing",
+    "week list: expected 2,2,3,3,4,4,5,5,6,6,7,7,8,9,10, got "
+   ]
+  },
+  {
+   "id": "S5",
+   "correct": 18,
+   "total": 21,
+   "errors": [
+    "Assignment 3 points: expected 20, got nothing",
+    "Assignment 4 points: expected 20, got nothing",
+    "Final exam points: expected 100, got nothing"
+   ]
+  }
+ ],
+ "correct": 57,
+ "total": 89,
+ "wrong": 0,
+ "missing": 32,
+ "msPerPage": 3329,
+ "accuracy": 64,
+ "pages": 11
+}

@@ -1,0 +1,59 @@
+{
+ "setting": "C",
+ "name": "2400 px, page straightened",
+ "height": 2400,
+ "rotateAuto": true,
+ "documents": [
+  {
+   "id": "S1",
+   "correct": 16,
+   "total": 17,
+   "errors": [
+    "week list: expected 1,2,3,4,5,6,7,8,9,10, got 1,2,3,4,5,6,7,9,10"
+   ]
+  },
+  {
+   "id": "S2",
+   "correct": 7,
+   "total": 7,
+   "errors": []
+  },
+  {
+   "id": "S3",
+   "correct": 15,
+   "total": 21,
+   "errors": [
+    "Assignment 1 points: expected 20, got nothing",
+    "Assignment 1 week: expected 1, got nothing",
+    "Assignment 4 points: expected 20, got nothing",
+    "Assignment 4 week: expected 4, got nothing",
+    "Assignment 5 points: expected 20, got nothing",
+    "Assignment 5 week: expected 6, got nothing"
+   ]
+  },
+  {
+   "id": "S4",
+   "correct": 21,
+   "total": 23,
+   "errors": [
+    "End term points: expected 40, got nothing",
+    "week list: expected 2,2,3,3,4,4,5,5,6,6,7,7,8,9,10, got 2,2,3,3,4,4,5,6,6,7,7,8,9,10"
+   ]
+  },
+  {
+   "id": "S5",
+   "correct": 20,
+   "total": 21,
+   "errors": [
+    "Final exam points: expected 100, got nothing"
+   ]
+  }
+ ],
+ "correct": 79,
+ "total": 89,
+ "wrong": 0,
+ "missing": 10,
+ "msPerPage": 2903,
+ "accuracy": 88.8,
+ "pages": 11
+}

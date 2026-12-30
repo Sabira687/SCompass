@@ -1,0 +1,17 @@
+{
+  "note": "Correct answers typed by hand from the page images before the first OCR run. Only task titles, points and weeks, no names.",
+  "documents": [
+    { "id": "S1", "course": "Capstone Project", "file": "Capstone Project.pdf",
+      "grading": { "pages": [11], "rows": [["PA1", 30], ["PA2", 30], ["Midterm", 40], ["PA3", 30], ["PA4", 30], ["End term", 40], ["Final exam", 100]] },
+      "deadlines": { "pages": [9, 10], "weeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] } },
+    { "id": "S2", "course": "Entrepreneurship", "file": "Entrepreneurship_syllabus.pdf",
+      "grading": { "pages": [7], "rows": [["Assignment 1", 10], ["Assignment 2", 10], ["Midterm", 10], ["Assignment 3", 10], ["Assignment 4", 10], ["End term", 10], ["Final exam", 40]] } },
+    { "id": "S3", "course": "Introduction to Cybersecurity", "file": "ISF.pdf",
+      "grading": { "pages": [7, 8], "rows": [["Assignment 1", 20, 1], ["Assignment 2", 20, 2], ["Assignment 3", 20, 3], ["Assignment 4", 20, 4], ["Midterm", 20, 5], ["Assignment 5", 20, 6], ["Assignment 6", 20, 7], ["Assignment 7", 20, 8], ["Assignment 8", 20, 9], ["End term", 20, 10], ["Final exam", 100]] } },
+    { "id": "S4", "course": "Software Architecture", "file": "Software Architecture (2).pdf",
+      "grading": { "pages": [15], "rows": [["Assignment 1", 20], ["Assignment 2", 20], ["Assignment 3", 20], ["Midterm", 40], ["Assignment 4", 20], ["Assignment 5", 20], ["Assignment 6", 20], ["End term", 40]] },
+      "deadlines": { "pages": [13, 14, 15], "weeks": [2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10] } },
+    { "id": "S5", "course": "Software Quality Assurance and Testing", "file": "Syllabus SQAT 26-27.pdf",
+      "grading": { "pages": [14, 15], "rows": [["Assignment 1", 20, 1], ["Assignment 2", 20, 2], ["Assignment 3", 20, 3], ["Assignment 4", 20, 4], ["Midterm", 20, 5], ["Assignment 5", 20, 6], ["Assignment 6", 20, 7], ["Assignment 7", 20, 8], ["Assignment 8", 20, 9], ["End term", 20, 10], ["Final exam", 100]] } }
+  ]
+}

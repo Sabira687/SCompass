@@ -1,0 +1,50 @@
+{
+ "setting": "E",
+ "name": "2400 px, page straightened, table lines erased",
+ "height": 2400,
+ "rotateAuto": true,
+ "removeLines": true,
+ "documents": [
+  {
+   "id": "S1",
+   "correct": 16,
+   "total": 17,
+   "errors": [
+    "week list: expected 1,2,3,4,5,6,7,8,9,10, got 1,2,3,4,5,6,7,9,10"
+   ]
+  },
+  {
+   "id": "S2",
+   "correct": 7,
+   "total": 7,
+   "errors": []
+  },
+  {
+   "id": "S3",
+   "correct": 20,
+   "total": 21,
+   "errors": [
+    "End term points: expected 20, got nothing"
+   ]
+  },
+  {
+   "id": "S4",
+   "correct": 23,
+   "total": 23,
+   "errors": []
+  },
+  {
+   "id": "S5",
+   "correct": 21,
+   "total": 21,
+   "errors": []
+  }
+ ],
+ "correct": 87,
+ "total": 89,
+ "wrong": 0,
+ "missing": 2,
+ "msPerPage": 2889,
+ "accuracy": 97.8,
+ "pages": 11
+}
